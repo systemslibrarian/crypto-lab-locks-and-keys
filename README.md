@@ -200,7 +200,7 @@ encrypt the data with that, because the ceiling you meet in Step 2 is real and b
 symmetric operation is orders of magnitude faster.
 
 Newer systems increasingly use curve-based constructions rather than RSA for the same jobs, and
-post-quantum key establishment (ML-KEM) for key transport. The fleet covers all three. Quantum computers already exist. Q-Day would require a machine able to break deployed public-key systems. ML-KEM runs on ordinary computers and aims to protect key establishment even then.
+post-quantum key establishment (ML-KEM) for key transport. The fleet covers all three. Quantum computers already exist. Fault tolerance keeps errors in check during a calculation. Q-Day would require enough capacity and speed to break a deployed public-key system in practice. ML-KEM runs on ordinary computers and aims to protect key establishment even then.
 
 ## How to Run Locally
 
