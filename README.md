@@ -326,6 +326,18 @@ Also owed to the catalog, and not done from here: the card, the category, the
 `tools/playwright-ports.json` pin for port 4721, and the `tools/dispatch-census.json` row —
 `dispatch-sync check` reports this lab as `UNPINNED-LAB` until that row exists.
 
+## Further reading
+
+The reading section is visible after the lesson, outside `<main>` and before the footer.
+Its single defining reference covers both algorithms; no unrelated sources were added
+to reach a quota.
+
+- **Encrypt/decrypt and sign/verify:** K. Moriarty (ed.), B. Kaliski, J. Jonsson and A. Rusch. *PKCS #1: RSA Cryptography Specifications Version 2.2*. RFC 8017, RFC Editor, 2016. [doi:10.17487/RFC8017](https://doi.org/10.17487/RFC8017). Sections 7.1 and 8.1 define RSA-OAEP and RSA-PSS. Catalog CL18904. Crossref records Moriarty separately as editor; that role is retained here.
+
+DOI metadata, edition and catalog identity were checked on **21 December 2026 UTC**.
+This bibliographic update is separate from a scientific reading or full Accuracy pass;
+[the verification record](docs/doi-verification.json) preserves its scope.
+
 ## Related Demos
 
 - [Educational RSA](https://systemslibrarian.github.io/crypto-lab-rsa-educational/) — the number

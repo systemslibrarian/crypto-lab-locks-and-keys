@@ -78,6 +78,15 @@ body {
 #app code {
   font-family: var(--mono);
 }
+
+#further-reading {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+#further-reading a { overflow-wrap: anywhere; }
 #app :is(button, input, textarea, summary, [tabindex]):focus-visible {
   outline: 2px solid var(--accent-text);
   outline-offset: 2px;

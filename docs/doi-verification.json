@@ -1,0 +1,27 @@
+{
+  "checkedUtc": "2026-12-21T00:42:21.233990+00:00",
+  "scope": "Bibliographic DOI, edition, author/editor and catalog-identity check for the existing RSA-OAEP/RSA-PSS reference. No new scientific reading credit, full Accuracy acceptance or cryptanalysis. Full rollout states remain unchanged.",
+  "catalog": "https://docs.google.com/spreadsheets/d/1vHIyL88IBZHCdwqUG6-ilhVkJpnoqcpyl6CZCqxT-kM/edit",
+  "records": [
+    {
+      "catalogId": "CL18904",
+      "catalogRowAtCheck": 43937,
+      "doi": "10.17487/RFC8017",
+      "crossrefDoi": "10.17487/rfc8017",
+      "title": "PKCS #1: RSA Cryptography Specifications Version 2.2",
+      "authors": [
+        "B. Kaliski",
+        "J. Jonsson",
+        "A. Rusch"
+      ],
+      "editors": [
+        "K. Moriarty"
+      ],
+      "year": 2016,
+      "publisher": "RFC Editor",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc8017",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC8017"
+    }
+  ]
+}
