@@ -1,7 +1,7 @@
 {
-  "checkedUtc": "2026-12-21T00:42:21.233990+00:00",
+  "checkedUtc": "2026-12-22T03:15:20.420717+00:00",
   "scope": "Bibliographic DOI, edition, author/editor and catalog-identity check for the existing RSA-OAEP/RSA-PSS reference. No new scientific reading credit, full Accuracy acceptance or cryptanalysis. Full rollout states remain unchanged.",
-  "catalog": "https://docs.google.com/spreadsheets/d/1vHIyL88IBZHCdwqUG6-ilhVkJpnoqcpyl6CZCqxT-kM/edit",
+  "catalog": "Master Catalog; dated work identities and row positions recorded in catalogSelection.",
   "records": [
     {
       "catalogId": "CL18904",
@@ -22,6 +22,126 @@
       "crossrefPages": null,
       "officialSource": "https://www.rfc-editor.org/info/rfc8017",
       "crossrefSource": "https://api.crossref.org/works/10.17487/RFC8017"
+    },
+    {
+      "doi": "10.6028/NIST.FIPS.180-4",
+      "crossrefDoi": "10.6028/nist.fips.180-4",
+      "title": "Secure Hash Standard (SHS)",
+      "authors": [
+        "National Institute of Standards and Technology (US)"
+      ],
+      "editors": [],
+      "year": 2015,
+      "publisher": "National Institute of Standards and Technology (U.S.)",
+      "citation": "National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015.",
+      "officialSource": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+      "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.FIPS.180-4",
+      "catalogId": "CL18621",
+      "catalogRowAtCheck": 43654,
+      "catalogIdentityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only.",
+      "checkedUtc": "2026-12-22T03:15:20.419172+00:00"
+    },
+    {
+      "doi": "10.6028/NIST.FIPS.186-5",
+      "crossrefDoi": "10.6028/nist.fips.186-5",
+      "title": "Digital Signature Standard (DSS)",
+      "authors": [
+        "National Institute of Standards and Technology (US)"
+      ],
+      "editors": [],
+      "year": 2023,
+      "publisher": "National Institute of Standards and Technology (U.S.)",
+      "citation": "National Institute of Standards and Technology (US). Digital Signature Standard (DSS). FIPS 186-5, NIST, 2023.",
+      "officialSource": "https://csrc.nist.gov/pubs/fips/186-5/final",
+      "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.FIPS.186-5",
+      "catalogId": "CL11487",
+      "catalogRowAtCheck": 35053,
+      "catalogIdentityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only.",
+      "checkedUtc": "2026-12-22T03:15:20.419835+00:00",
+      "errataSource": "https://csrc.nist.gov/pubs/fips/186-5/final"
+    },
+    {
+      "doi": "10.6028/NIST.SP.800-57pt1r5",
+      "crossrefDoi": "10.6028/nist.sp.800-57pt1r5",
+      "title": "Recommendation for Key Management: Part 1 – General",
+      "authors": [
+        "Elaine Barker"
+      ],
+      "editors": [],
+      "year": 2020,
+      "publisher": "National Institute of Standards and Technology",
+      "citation": "Elaine Barker. Recommendation for Key Management: Part 1 – General. NIST SP 800-57 Part 1, Revision 5, 2020.",
+      "officialSource": "https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final",
+      "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.SP.800-57pt1r5",
+      "catalogId": "CL11481",
+      "catalogRowAtCheck": 35047,
+      "catalogIdentityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only.",
+      "checkedUtc": "2026-12-22T03:15:20.420673+00:00"
     }
-  ]
+  ],
+  "enrichmentScope": "Minimum-four relevant catalog DOI readings for RSA-OAEP encryption, RSA-PSS signing, their digest and key-purpose guidance. Existing template citations retained; no change to cryptographic operations or scientific acceptance.",
+  "addedReadingRecords": [
+    {
+      "label": "SHA-256 function specification",
+      "citation": "National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015.",
+      "doi": "10.6028/NIST.FIPS.180-4",
+      "catalogId": "CL18621",
+      "checkedUtc": "2026-12-22",
+      "note": "Defines SHA-256, used by the lab’s RSA-OAEP/MGF1 and RSA-PSS operations. PKCS #1 separately defines their complete padding and encoding rules."
+    },
+    {
+      "label": "EdDSA in the digital signature standard",
+      "citation": "National Institute of Standards and Technology (US). Digital Signature Standard (DSS). FIPS 186-5, NIST, 2023.",
+      "doi": "10.6028/NIST.FIPS.186-5",
+      "catalogId": "CL11487",
+      "checkedUtc": "2026-12-22",
+      "note": "The RSA signature specification complements PKCS #1 for the lab’s RSA-PSS signing and verification lesson. Encryption and signing remain different key uses."
+    },
+    {
+      "label": "Key hierarchy and lifecycle",
+      "citation": "Elaine Barker. Recommendation for Key Management: Part 1 – General. NIST SP 800-57 Part 1, Revision 5, 2020.",
+      "doi": "10.6028/NIST.SP.800-57pt1r5",
+      "catalogId": "CL11481",
+      "checkedUtc": "2026-12-22",
+      "note": "Key-management guidance for assigning keys to purposes and managing their lifetimes. The classroom reuse of one RSA pair for two demonstrations does not establish a production key-management profile."
+    }
+  ],
+  "catalogSelection": {
+    "checkedUtc": "2026-12-22T03:15:20.420720+00:00",
+    "method": "Direct fit to existing constructions and implementation components; original publications and normative standards preferred. Existing citation copy retained. No new scientific review credit.",
+    "records": [
+      {
+        "doi": "10.17487/RFC8017",
+        "catalogId": "CL18904",
+        "catalogRowAtCheck": 43937,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only.",
+        "selectionReason": "The defining PKCS #1 specification for the demonstrated RSA-OAEP and RSA-PSS encodings."
+      },
+      {
+        "doi": "10.6028/NIST.FIPS.180-4",
+        "catalogId": "CL18621",
+        "catalogRowAtCheck": 43654,
+        "catalogReviewStatusAtCheck": "Reviewed",
+        "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only.",
+        "selectionReason": "Defines SHA-256, used by the lab’s RSA-OAEP/MGF1 and RSA-PSS operations. PKCS #1 separately defines their complete padding and encoding rules."
+      },
+      {
+        "doi": "10.6028/NIST.FIPS.186-5",
+        "catalogId": "CL11487",
+        "catalogRowAtCheck": 35053,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only.",
+        "selectionReason": "The RSA signature specification complements PKCS #1 for the lab’s RSA-PSS signing and verification lesson. Encryption and signing remain different key uses."
+      },
+      {
+        "doi": "10.6028/NIST.SP.800-57pt1r5",
+        "catalogId": "CL11481",
+        "catalogRowAtCheck": 35047,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only.",
+        "selectionReason": "Key-management guidance for assigning keys to purposes and managing their lifetimes. The classroom reuse of one RSA pair for two demonstrations does not establish a production key-management profile."
+      }
+    ]
+  }
 }

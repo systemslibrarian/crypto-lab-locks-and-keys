@@ -334,6 +334,12 @@ to reach a quota.
 
 - **Encrypt/decrypt and sign/verify:** K. Moriarty (ed.), B. Kaliski, J. Jonsson and A. Rusch. *PKCS #1: RSA Cryptography Specifications Version 2.2*. RFC 8017, RFC Editor, 2016. [doi:10.17487/RFC8017](https://doi.org/10.17487/RFC8017). Sections 7.1 and 8.1 define RSA-OAEP and RSA-PSS. Catalog CL18904. Crossref records Moriarty separately as editor; that role is retained here.
 
+- **SHA-256 function specification.** National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015. [doi:10.6028/NIST.FIPS.180-4](https://doi.org/10.6028/NIST.FIPS.180-4). Defines SHA-256, used by the lab’s RSA-OAEP/MGF1 and RSA-PSS operations. PKCS #1 separately defines their complete padding and encoding rules.
+- **EdDSA in the digital signature standard.** National Institute of Standards and Technology (US). Digital Signature Standard (DSS). FIPS 186-5, NIST, 2023. [doi:10.6028/NIST.FIPS.186-5](https://doi.org/10.6028/NIST.FIPS.186-5). The RSA signature specification complements PKCS #1 for the lab’s RSA-PSS signing and verification lesson. Encryption and signing remain different key uses.
+- **Key hierarchy and lifecycle.** Elaine Barker. Recommendation for Key Management: Part 1 – General. NIST SP 800-57 Part 1, Revision 5, 2020. [doi:10.6028/NIST.SP.800-57pt1r5](https://doi.org/10.6028/NIST.SP.800-57pt1r5). Key-management guidance for assigning keys to purposes and managing their lifetimes. The classroom reuse of one RSA pair for two demonstrations does not establish a production key-management profile.
+
+Additional catalog selections checked on **22 December 2026 UTC**. Earlier scientific and policy review dates remain unchanged.
+
 DOI metadata, edition and catalog identity were checked on **21 December 2026 UTC**.
 This bibliographic update is separate from a scientific reading or full Accuracy pass;
 [the verification record](docs/doi-verification.json) preserves its scope.
