@@ -773,8 +773,10 @@ export async function scan(page: Page, label: string): Promise<void> {
   // The landmark four are still wanted because they are best-practice rather
   // than WCAG-tagged, so `withTags` alone does not reach them — and this page has
   // exactly the shape they catch: a sticky `<header role="banner">` above a
-  // `<div id="app">` holding an `<aside class="cl-hero-why">`, one `<nav>` (the
-  // shared bar's actions), one `<main>` of five `<section>`s, and a `<footer>`.
+  // `<div id="app">` holding an `<aside class="cl-hero-why">`, three `<nav>`s
+  // (the shared bar's actions, the exhibit strip and Related demos, each with its
+  // own label, which `landmark-unique` judges), one `<main>` of six `<section>`s,
+  // and a `<footer>`.
   // The hero aside is a top-level complementary landmark inside `#app` and not
   // inside the `<main>`, which is the arrangement
   // `landmark-complementary-is-top-level` exists to judge.

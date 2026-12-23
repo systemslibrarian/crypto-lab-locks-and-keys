@@ -23,6 +23,14 @@ import { MAX_MESSAGE_BYTES, MODULUS_BITS } from './pair';
 
 const README = readFileSync(new URL('../../README.md', import.meta.url), 'utf8');
 const INDEX = readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
+/**
+ * The page's words without its markup. Step 2 prints the budget as
+ * `<strong data-max-bytes>190</strong>-byte`, which a byte-figure pattern reads
+ * only once the tags are gone. (Until the shared page layout, a footer link
+ * "How do real systems encrypt more than 190 bytes?" was the one place the raw
+ * HTML said it; that link list is now the generated Related demos block.)
+ */
+const INDEX_TEXT = INDEX.replace(/<[^>]+>/g, '');
 
 /** Written as a word in prose, which is how the wrong one got in. */
 const WORDS = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight',
@@ -101,7 +109,7 @@ describe('the page and the README agree with the constants', () => {
   it('quote the same message budget', () => {
     expect(MAX_MESSAGE_BYTES).toBe(MODULUS_BITS / 8 - 2 * 32 - 2);
     // Both documents mention the budget; neither may name a different number.
-    for (const [name, text] of [['README', README], ['index.html', INDEX]] as const) {
+    for (const [name, text] of [['README', README], ['index.html', INDEX_TEXT]] as const) {
       const numbers = Array.from(text.matchAll(/\b(\d{2,4})[- ]byte(?!s? of UTF)/g), (m) =>
         Number(m[1])
       );

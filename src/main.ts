@@ -28,6 +28,7 @@ import { mountStep4 } from './ui/step4';
 import { mountPinned } from './ui/pinnedPanel';
 import { mountQuestions } from './ui/quiz';
 import { settled } from './ui/settle';
+import { mountExhibitStrip } from './ui/exhibitStrip';
 
 /**
  * Report an environment that cannot run this lab, instead of leaving controls to
@@ -63,6 +64,7 @@ function boot(): void {
   message?.setAttribute('maxlength', String(MAX_MESSAGE_BYTES));
 
   mountQuestions();
+  mountExhibitStrip();
 
   if (webCryptoMissing()) {
     reportUnavailable();

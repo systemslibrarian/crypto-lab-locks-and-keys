@@ -213,12 +213,26 @@ test.describe('what the page says on arrival', () => {
     // three screens of prose. The depth moved into a disclosure rather than
     // being deleted, and this is the regression guard on that: a budget, not a
     // pixel value, so ordinary copy edits are free and another essay is not.
-    const screens = await page.evaluate(() => {
+    //
+    // The shared page layout puts the exhibit strip between the on-ramp and
+    // Step 1. It is navigation, not prose, and its first link goes straight to
+    // Step 1, so its height is not charged to the on-ramp's budget; instead that
+    // link must itself be on the first screen.
+    const { screens, stepOneLink } = await page.evaluate(() => {
       const button = document.querySelector('#make-pair');
-      if (!button) return Infinity;
-      return (button.getBoundingClientRect().top + window.scrollY) / window.innerHeight;
+      const strip = document.querySelector('.exhibit-strip');
+      const first = strip?.querySelector('a.exhibit-strip-item');
+      if (!button || !strip || !first) return { screens: Infinity, stepOneLink: Infinity };
+      return {
+        screens:
+          (button.getBoundingClientRect().top + window.scrollY - strip.getBoundingClientRect().height) /
+          window.innerHeight,
+        stepOneLink: (first.getBoundingClientRect().bottom + window.scrollY) / window.innerHeight,
+      };
     });
-    expect(screens, 'the first action must be within one screen at desktop width').toBeLessThan(1);
+    expect(screens, 'the first action must be within one screen of prose at desktop width').toBeLessThan(1);
+    await expect(page.locator('.exhibit-strip a.exhibit-strip-item').first()).toHaveAttribute('href', '#step-1');
+    expect(stepOneLink, "the strip's link to Step 1 must be on the first screen").toBeLessThan(1);
     // And the depth really is still available.
     await expect(page.locator('.intro-more')).toBeVisible();
     await expect(page.locator('.intro-more[open]')).toHaveCount(0);
