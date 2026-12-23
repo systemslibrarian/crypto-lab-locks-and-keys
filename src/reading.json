@@ -21,7 +21,7 @@
     "doi": "10.1007/bfb0055716",
     "catalogId": "CL13813",
     "checkedUtc": "2026-12-23",
-    "note": "Chosen-ciphertext attacks on protocols that used the older PKCS #1 v1.5 encryption padding; RFC 8017 keeps that padding only for compatibility with existing applications and requires RSA-OAEP, the scheme of Steps 2 and 3, for new ones."
+    "note": "Chosen-ciphertext attacks on protocols that used the older PKCS #1 v1.5 encryption padding; RFC 8017 keeps that padding only for compatibility with existing applications and requires new applications to support RSA-OAEP, the scheme of Steps 2 and 3."
   },
   {
     "label": "Original PSS paper",
@@ -37,7 +37,7 @@
     "doi": "10.1145/501983.502013",
     "catalogId": "CL11201",
     "checkedUtc": "2026-12-23",
-    "note": "Starts from the rule that an RSA key pair should either encrypt or sign but not both, and proves that in many cases one key pair can serve an encryption scheme and a signature scheme without compromising either, with RSA-PSS among the schemes analysed; read it beside Step 4, which uses one pair for both jobs."
+    "note": "Starts from the rule that an RSA key pair should be used only for encryption or only for signatures, and shows that in many cases using related keys for an encryption scheme and a signature scheme does not compromise the security of either; RSA-PSS and the OAEP+ encryption scheme are among those analysed. Read it beside Step 4, which reuses one pair for both jobs."
   },
   {
     "label": "Encrypt/decrypt and sign/verify",
