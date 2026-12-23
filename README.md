@@ -328,35 +328,35 @@ Also owed to the catalog, and not done from here: the card, the category, the
 
 ## Further reading
 
-The reading section is visible after the lesson, outside `<main>` and before the footer.
-Its single defining reference covers both algorithms; no unrelated sources were added
-to reach a quota.
+<!-- BEGIN GENERATED FURTHER READING -->
 
-- **Encrypt/decrypt and sign/verify:** K. Moriarty (ed.), B. Kaliski, J. Jonsson and A. Rusch. *PKCS #1: RSA Cryptography Specifications Version 2.2*. RFC 8017, RFC Editor, 2016. [doi:10.17487/RFC8017](https://doi.org/10.17487/RFC8017). Sections 7.1 and 8.1 define RSA-OAEP and RSA-PSS. Catalog CL18904. Crossref records Moriarty separately as editor; that role is retained here.
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
 
+- **Original RSA paper.** R. L. Rivest, A. Shamir and L. Adleman. A Method for Obtaining Digital Signatures and Public-Key Cryptosystems. Communications of the ACM 21(2), 1978, pp. 120–126. [doi:10.1145/359340.359342](https://doi.org/10.1145/359340.359342). Introduces encryption in which publishing the encryption key does not reveal the decryption key, and signatures made with the private key that anyone can check with the public one: the two jobs one pair does in Steps 1 to 4.
+- **Original OAEP paper.** M. Bellare and P. Rogaway. Optimal Asymmetric Encryption. Advances in Cryptology – EUROCRYPT ’94, Springer, 1995, pp. 92–111. [doi:10.1007/bfb0053428](https://doi.org/10.1007/bfb0053428). The paper that introduced OAEP, the randomized padding of the RSA-OAEP encryption in Steps 2 and 3, which is why the same note encrypted twice gives two different blocks.
+- **Chosen-ciphertext attack on PKCS #1 v1.5 encryption.** D. Bleichenbacher. Chosen Ciphertext Attacks Against Protocols Based on the RSA Encryption Standard PKCS #1. Advances in Cryptology – CRYPTO ’98, Springer, 1998, pp. 1–12. [doi:10.1007/bfb0055716](https://doi.org/10.1007/bfb0055716). Chosen-ciphertext attacks on protocols that used the older PKCS #1 v1.5 encryption padding; RFC 8017 keeps that padding only for compatibility with existing applications and requires RSA-OAEP, the scheme of Steps 2 and 3, for new ones.
+- **Original PSS paper.** M. Bellare and P. Rogaway. The Exact Security of Digital Signatures – How to Sign with RSA and Rabin. Advances in Cryptology – EUROCRYPT ’96, Springer, 1996, pp. 399–416. [doi:10.1007/3-540-68339-9_34](https://doi.org/10.1007/3-540-68339-9_34). The paper that introduced the probabilistic signature scheme (PSS) behind the RSA-PSS signing and checking of Step 4, which puts a fresh random salt into every signature.
+- **One key pair for encryption and signatures.** S. Haber and B. Pinkas. Securely Combining Public-Key Cryptosystems. Proceedings of the 8th ACM Conference on Computer and Communications Security (CCS ’01), ACM, 2001, pp. 215–224. [doi:10.1145/501983.502013](https://doi.org/10.1145/501983.502013). Starts from the rule that an RSA key pair should either encrypt or sign but not both, and proves that in many cases one key pair can serve an encryption scheme and a signature scheme without compromising either, with RSA-PSS among the schemes analysed; read it beside Step 4, which uses one pair for both jobs.
+- **Encrypt/decrypt and sign/verify.** K. Moriarty (ed.), B. Kaliski, J. Jonsson and A. Rusch. PKCS #1: RSA Cryptography Specifications Version 2.2. RFC 8017, RFC Editor, 2016. [doi:10.17487/RFC8017](https://doi.org/10.17487/RFC8017). Section 7.1 defines RSA-OAEP encryption; Section 8.1 defines RSA-PSS signatures.
 - **SHA-256 function specification.** National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015. [doi:10.6028/NIST.FIPS.180-4](https://doi.org/10.6028/NIST.FIPS.180-4). Defines SHA-256, used by the lab’s RSA-OAEP/MGF1 and RSA-PSS operations. PKCS #1 separately defines their complete padding and encoding rules.
 - **EdDSA in the digital signature standard.** National Institute of Standards and Technology (US). Digital Signature Standard (DSS). FIPS 186-5, NIST, 2023. [doi:10.6028/NIST.FIPS.186-5](https://doi.org/10.6028/NIST.FIPS.186-5). The RSA signature specification complements PKCS #1 for the lab’s RSA-PSS signing and verification lesson. Encryption and signing remain different key uses.
 - **Key hierarchy and lifecycle.** Elaine Barker. Recommendation for Key Management: Part 1 – General. NIST SP 800-57 Part 1, Revision 5, 2020. [doi:10.6028/NIST.SP.800-57pt1r5](https://doi.org/10.6028/NIST.SP.800-57pt1r5). Key-management guidance for assigning keys to purposes and managing their lifetimes. The classroom reuse of one RSA pair for two demonstrations does not establish a production key-management profile.
 
-Additional catalog selections checked on **22 December 2026 UTC**. Earlier scientific and policy review dates remain unchanged.
+<!-- END GENERATED FURTHER READING -->
 
-DOI metadata, edition and catalog identity were checked on **21 December 2026 UTC**.
-This bibliographic update is separate from a scientific reading or full Accuracy pass;
-[the verification record](docs/doi-verification.json) preserves its scope.
+The page and this list share `src/reading.json`. Run `npm run reading:write` after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records the DOI checks: bibliographic metadata, editions and catalog identities on 21 and 22 December 2026 UTC, and the research papers added on 23 December 2026 UTC against their OpenAlex records.
 
 ## Related Demos
 
-- [Educational RSA](https://systemslibrarian.github.io/crypto-lab-rsa-educational/) — the number
-  theory this lab deliberately keeps off the screen. The right place to send anyone who asks
-  "but how?"
-- [Iron Letter](https://systemslibrarian.github.io/crypto-lab-iron-letter/) — ECIES P-256 against
-  RSA-OAEP directly, and the key-size trade-off.
-- [HPKE Envelope](https://systemslibrarian.github.io/crypto-lab-hpke-envelope/) — how public-key
-  encryption is actually packaged today, and the answer to Step 2's 190-byte ceiling.
-- [Ed25519 Forge](https://systemslibrarian.github.io/crypto-lab-ed25519-forge/) — signatures in
-  their own right, once Step 4 has made the point.
-- [Hash Zoo](https://systemslibrarian.github.io/crypto-lab-hash-zoo/) — step 1 of the "Start
-  here" path, which this lab follows.
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [Educational RSA](https://systemslibrarian.github.io/crypto-lab-rsa-educational/)
+- [Iron Letter](https://systemslibrarian.github.io/crypto-lab-iron-letter/)
+- [HPKE Envelope](https://systemslibrarian.github.io/crypto-lab-hpke-envelope/)
+- [Ed25519 Forge](https://systemslibrarian.github.io/crypto-lab-ed25519-forge/)
+- [Hash Zoo](https://systemslibrarian.github.io/crypto-lab-hash-zoo/)
+
+<!-- END GENERATED RELATED DEMOS -->
 
 ---
 

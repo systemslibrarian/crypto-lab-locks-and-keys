@@ -1,0 +1,74 @@
+[
+  {
+    "label": "Original RSA paper",
+    "citation": "R. L. Rivest, A. Shamir and L. Adleman. A Method for Obtaining Digital Signatures and Public-Key Cryptosystems. Communications of the ACM 21(2), 1978, pp. 120–126.",
+    "doi": "10.1145/359340.359342",
+    "catalogId": "CL10132",
+    "checkedUtc": "2026-12-23",
+    "note": "Introduces encryption in which publishing the encryption key does not reveal the decryption key, and signatures made with the private key that anyone can check with the public one: the two jobs one pair does in Steps 1 to 4."
+  },
+  {
+    "label": "Original OAEP paper",
+    "citation": "M. Bellare and P. Rogaway. Optimal Asymmetric Encryption. Advances in Cryptology – EUROCRYPT ’94, Springer, 1995, pp. 92–111.",
+    "doi": "10.1007/bfb0053428",
+    "catalogId": "CL17419",
+    "checkedUtc": "2026-12-23",
+    "note": "The paper that introduced OAEP, the randomized padding of the RSA-OAEP encryption in Steps 2 and 3, which is why the same note encrypted twice gives two different blocks."
+  },
+  {
+    "label": "Chosen-ciphertext attack on PKCS #1 v1.5 encryption",
+    "citation": "D. Bleichenbacher. Chosen Ciphertext Attacks Against Protocols Based on the RSA Encryption Standard PKCS #1. Advances in Cryptology – CRYPTO ’98, Springer, 1998, pp. 1–12.",
+    "doi": "10.1007/bfb0055716",
+    "catalogId": "CL13813",
+    "checkedUtc": "2026-12-23",
+    "note": "Chosen-ciphertext attacks on protocols that used the older PKCS #1 v1.5 encryption padding; RFC 8017 keeps that padding only for compatibility with existing applications and requires RSA-OAEP, the scheme of Steps 2 and 3, for new ones."
+  },
+  {
+    "label": "Original PSS paper",
+    "citation": "M. Bellare and P. Rogaway. The Exact Security of Digital Signatures – How to Sign with RSA and Rabin. Advances in Cryptology – EUROCRYPT ’96, Springer, 1996, pp. 399–416.",
+    "doi": "10.1007/3-540-68339-9_34",
+    "catalogId": "CL15219",
+    "checkedUtc": "2026-12-23",
+    "note": "The paper that introduced the probabilistic signature scheme (PSS) behind the RSA-PSS signing and checking of Step 4, which puts a fresh random salt into every signature."
+  },
+  {
+    "label": "One key pair for encryption and signatures",
+    "citation": "S. Haber and B. Pinkas. Securely Combining Public-Key Cryptosystems. Proceedings of the 8th ACM Conference on Computer and Communications Security (CCS ’01), ACM, 2001, pp. 215–224.",
+    "doi": "10.1145/501983.502013",
+    "catalogId": "CL11201",
+    "checkedUtc": "2026-12-23",
+    "note": "Starts from the rule that an RSA key pair should either encrypt or sign but not both, and proves that in many cases one key pair can serve an encryption scheme and a signature scheme without compromising either, with RSA-PSS among the schemes analysed; read it beside Step 4, which uses one pair for both jobs."
+  },
+  {
+    "label": "Encrypt/decrypt and sign/verify",
+    "citation": "K. Moriarty (ed.), B. Kaliski, J. Jonsson and A. Rusch. PKCS #1: RSA Cryptography Specifications Version 2.2. RFC 8017, RFC Editor, 2016.",
+    "doi": "10.17487/RFC8017",
+    "catalogId": "CL18904",
+    "checkedUtc": "2026-12-21",
+    "note": "Section 7.1 defines RSA-OAEP encryption; Section 8.1 defines RSA-PSS signatures."
+  },
+  {
+    "label": "SHA-256 function specification",
+    "citation": "National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015.",
+    "doi": "10.6028/NIST.FIPS.180-4",
+    "catalogId": "CL18621",
+    "checkedUtc": "2026-12-22",
+    "note": "Defines SHA-256, used by the lab’s RSA-OAEP/MGF1 and RSA-PSS operations. PKCS #1 separately defines their complete padding and encoding rules."
+  },
+  {
+    "label": "EdDSA in the digital signature standard",
+    "citation": "National Institute of Standards and Technology (US). Digital Signature Standard (DSS). FIPS 186-5, NIST, 2023.",
+    "doi": "10.6028/NIST.FIPS.186-5",
+    "catalogId": "CL11487",
+    "checkedUtc": "2026-12-22",
+    "note": "The RSA signature specification complements PKCS #1 for the lab’s RSA-PSS signing and verification lesson. Encryption and signing remain different key uses."
+  },
+  {
+    "label": "Key hierarchy and lifecycle",
+    "citation": "Elaine Barker. Recommendation for Key Management: Part 1 – General. NIST SP 800-57 Part 1, Revision 5, 2020.",
+    "doi": "10.6028/NIST.SP.800-57pt1r5",
+    "catalogId": "CL11481",
+    "checkedUtc": "2026-12-22",
+    "note": "Key-management guidance for assigning keys to purposes and managing their lifetimes. The classroom reuse of one RSA pair for two demonstrations does not establish a production key-management profile."
+  }
+]

@@ -426,16 +426,40 @@
         </section>
       </main>
 
-      <section id="further-reading" aria-labelledby="further-reading-title">
-        <h2 id="further-reading-title">Further reading</h2>
-        <p>This RFC defines the two RSA algorithms used in the lesson.</p>
-        <ul role="list">
-          <li role="listitem" data-paper-id="CL18904"><strong>Encrypt/decrypt and sign/verify.</strong> K. Moriarty (ed.), B. Kaliski, J. Jonsson and A. Rusch. <cite>PKCS #1: RSA Cryptography Specifications Version 2.2</cite>. RFC 8017, RFC Editor, 2016. <a href="https://doi.org/10.17487/RFC8017" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC8017</a>. Section 7.1 defines RSA-OAEP encryption; Section 8.1 defines RSA-PSS signatures.</li>
-          <li role="listitem" data-reading-added="minimum-four" data-paper-id="CL18621"><strong>SHA-256 function specification.</strong> National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015. <a href="https://doi.org/10.6028/NIST.FIPS.180-4" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.180-4</a>. Defines SHA-256, used by the lab’s RSA-OAEP/MGF1 and RSA-PSS operations. PKCS #1 separately defines their complete padding and encoding rules.</li>
-          <li role="listitem" data-reading-added="minimum-four" data-paper-id="CL11487"><strong>EdDSA in the digital signature standard.</strong> National Institute of Standards and Technology (US). Digital Signature Standard (DSS). FIPS 186-5, NIST, 2023. <a href="https://doi.org/10.6028/NIST.FIPS.186-5" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.186-5</a>. The RSA signature specification complements PKCS #1 for the lab’s RSA-PSS signing and verification lesson. Encryption and signing remain different key uses.</li>
-          <li role="listitem" data-reading-added="minimum-four" data-paper-id="CL11481"><strong>Key hierarchy and lifecycle.</strong> Elaine Barker. Recommendation for Key Management: Part 1 – General. NIST SP 800-57 Part 1, Revision 5, 2020. <a href="https://doi.org/10.6028/NIST.SP.800-57pt1r5" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.SP.800-57pt1r5</a>. Key-management guidance for assigning keys to purposes and managing their lifetimes. The classroom reuse of one RSA pair for two demonstrations does not establish a production key-management profile.</li>
-        </ul>
-      </section>
+      <!-- BEGIN GENERATED FURTHER READING -->
+
+<section id="further-reading" aria-labelledby="further-reading-title">
+    <h2 id="further-reading-title">Further reading</h2>
+    <p>The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.</p>
+    <ul role="list">
+      <li><strong>Original RSA paper.</strong> R. L. Rivest, A. Shamir and L. Adleman. A Method for Obtaining Digital Signatures and Public-Key Cryptosystems. Communications of the ACM 21(2), 1978, pp. 120–126. <a href="https://doi.org/10.1145/359340.359342" target="_blank" rel="noopener noreferrer">doi:10.1145/359340.359342</a>. Introduces encryption in which publishing the encryption key does not reveal the decryption key, and signatures made with the private key that anyone can check with the public one: the two jobs one pair does in Steps 1 to 4.</li>
+      <li><strong>Original OAEP paper.</strong> M. Bellare and P. Rogaway. Optimal Asymmetric Encryption. Advances in Cryptology – EUROCRYPT ’94, Springer, 1995, pp. 92–111. <a href="https://doi.org/10.1007/bfb0053428" target="_blank" rel="noopener noreferrer">doi:10.1007/bfb0053428</a>. The paper that introduced OAEP, the randomized padding of the RSA-OAEP encryption in Steps 2 and 3, which is why the same note encrypted twice gives two different blocks.</li>
+      <li><strong>Chosen-ciphertext attack on PKCS #1 v1.5 encryption.</strong> D. Bleichenbacher. Chosen Ciphertext Attacks Against Protocols Based on the RSA Encryption Standard PKCS #1. Advances in Cryptology – CRYPTO ’98, Springer, 1998, pp. 1–12. <a href="https://doi.org/10.1007/bfb0055716" target="_blank" rel="noopener noreferrer">doi:10.1007/bfb0055716</a>. Chosen-ciphertext attacks on protocols that used the older PKCS #1 v1.5 encryption padding; RFC 8017 keeps that padding only for compatibility with existing applications and requires RSA-OAEP, the scheme of Steps 2 and 3, for new ones.</li>
+      <li><strong>Original PSS paper.</strong> M. Bellare and P. Rogaway. The Exact Security of Digital Signatures – How to Sign with RSA and Rabin. Advances in Cryptology – EUROCRYPT ’96, Springer, 1996, pp. 399–416. <a href="https://doi.org/10.1007/3-540-68339-9_34" target="_blank" rel="noopener noreferrer">doi:10.1007/3-540-68339-9_34</a>. The paper that introduced the probabilistic signature scheme (PSS) behind the RSA-PSS signing and checking of Step 4, which puts a fresh random salt into every signature.</li>
+      <li><strong>One key pair for encryption and signatures.</strong> S. Haber and B. Pinkas. Securely Combining Public-Key Cryptosystems. Proceedings of the 8th ACM Conference on Computer and Communications Security (CCS ’01), ACM, 2001, pp. 215–224. <a href="https://doi.org/10.1145/501983.502013" target="_blank" rel="noopener noreferrer">doi:10.1145/501983.502013</a>. Starts from the rule that an RSA key pair should either encrypt or sign but not both, and proves that in many cases one key pair can serve an encryption scheme and a signature scheme without compromising either, with RSA-PSS among the schemes analysed; read it beside Step 4, which uses one pair for both jobs.</li>
+      <li><strong>Encrypt/decrypt and sign/verify.</strong> K. Moriarty (ed.), B. Kaliski, J. Jonsson and A. Rusch. PKCS #1: RSA Cryptography Specifications Version 2.2. RFC 8017, RFC Editor, 2016. <a href="https://doi.org/10.17487/RFC8017" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC8017</a>. Section 7.1 defines RSA-OAEP encryption; Section 8.1 defines RSA-PSS signatures.</li>
+      <li><strong>SHA-256 function specification.</strong> National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, NIST, 2015. <a href="https://doi.org/10.6028/NIST.FIPS.180-4" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.180-4</a>. Defines SHA-256, used by the lab’s RSA-OAEP/MGF1 and RSA-PSS operations. PKCS #1 separately defines their complete padding and encoding rules.</li>
+      <li><strong>EdDSA in the digital signature standard.</strong> National Institute of Standards and Technology (US). Digital Signature Standard (DSS). FIPS 186-5, NIST, 2023. <a href="https://doi.org/10.6028/NIST.FIPS.186-5" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.186-5</a>. The RSA signature specification complements PKCS #1 for the lab’s RSA-PSS signing and verification lesson. Encryption and signing remain different key uses.</li>
+      <li><strong>Key hierarchy and lifecycle.</strong> Elaine Barker. Recommendation for Key Management: Part 1 – General. NIST SP 800-57 Part 1, Revision 5, 2020. <a href="https://doi.org/10.6028/NIST.SP.800-57pt1r5" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.SP.800-57pt1r5</a>. Key-management guidance for assigning keys to purposes and managing their lifetimes. The classroom reuse of one RSA pair for two demonstrations does not establish a production key-management profile.</li>
+    </ul>
+  </section>
+
+<!-- END GENERATED FURTHER READING -->
+
+      <!-- BEGIN GENERATED RELATED DEMOS -->
+
+<nav class="related-demos" aria-labelledby="related-demos-title">
+    <h2 id="related-demos-title">Related demos</h2>
+    <ul role="list">
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-rsa-educational/">Educational RSA</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-iron-letter/">Iron Letter</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-hpke-envelope/">HPKE Envelope</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-ed25519-forge/">Ed25519 Forge</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-hash-zoo/">Hash Zoo</a></li>
+    </ul>
+  </nav>
+
+<!-- END GENERATED RELATED DEMOS -->
 
       <footer class="scripture-footer">
         <p class="footer-next">Where to go next:</p>

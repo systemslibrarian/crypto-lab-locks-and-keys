@@ -77,6 +77,95 @@
       "catalogRowAtCheck": 35047,
       "catalogIdentityStatus": "Exact title and DOI matched to the current Master Catalog on 2026-12-22. Bibliographic identity only.",
       "checkedUtc": "2026-12-22T03:15:20.420673+00:00"
+    },
+    {
+      "doi": "10.1145/359340.359342",
+      "title": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems",
+      "authors": [
+        "Ronald L. Rivest",
+        "Adi Shamir",
+        "Leonard M. Adleman"
+      ],
+      "year": 1978,
+      "venue": "Communications of the ACM 21(2)",
+      "pages": "120-126",
+      "catalogId": "CL10132",
+      "citation": "R. L. Rivest, A. Shamir and L. Adleman. A Method for Obtaining Digital Signatures and Public-Key Cryptosystems. Communications of the ACM 21(2), 1978, pp. 120–126.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1145/359340.359342",
+      "catalogIdentityStatus": "Title and first author match catalog row CL10132, which gives no year and lists the DTIC report DOI 10.21236/ada606588 with the venue Communications of the ACM. The citation uses the published journal article's DOI; OpenAlex gives 1978 for it.",
+      "abstractSource": "The note follows the OpenAlex abstract."
+    },
+    {
+      "doi": "10.1007/bfb0053428",
+      "title": "Optimal Asymmetric Encryption",
+      "authors": [
+        "Mihir Bellare",
+        "Phillip Rogaway"
+      ],
+      "year": 1995,
+      "venue": "Advances in Cryptology – EUROCRYPT ’94",
+      "publisher": "Springer",
+      "pages": "92-111",
+      "catalogId": "CL17419",
+      "citation": "M. Bellare and P. Rogaway. Optimal Asymmetric Encryption. Advances in Cryptology – EUROCRYPT ’94, Springer, 1995, pp. 92–111.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/bfb0053428",
+      "catalogIdentityStatus": "DOI, title, year (1995) and first author match catalog row CL17419. The catalog names the venue EUROCRYPT 1995; the paper is in the EUROCRYPT ’94 proceedings, published in 1995, and the citation says so.",
+      "abstractSource": "OpenAlex holds no abstract for this DOI, and a title search found no other OpenAlex record of the paper with one. The note states only the paper's well-known subject, which its title names, and how it connects to this lab's own text."
+    },
+    {
+      "doi": "10.1007/bfb0055716",
+      "title": "Chosen ciphertext attacks against protocols based on the RSA encryption standard PKCS #1",
+      "authors": [
+        "Daniel Bleichenbacher"
+      ],
+      "year": 1998,
+      "venue": "Advances in Cryptology – CRYPTO ’98",
+      "publisher": "Springer",
+      "pages": "1-12",
+      "catalogId": "CL13813",
+      "citation": "D. Bleichenbacher. Chosen Ciphertext Attacks Against Protocols Based on the RSA Encryption Standard PKCS #1. Advances in Cryptology – CRYPTO ’98, Springer, 1998, pp. 1–12.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/bfb0055716",
+      "catalogIdentityStatus": "DOI, title, year and first author match catalog row CL13813.",
+      "abstractSource": "OpenAlex holds no abstract for this DOI, and a title search found no other OpenAlex record of the paper with one. The note states only the paper's well-known subject, which its title names, and the RFC 8017 rule on the two encryption paddings."
+    },
+    {
+      "doi": "10.1007/3-540-68339-9_34",
+      "title": "The Exact Security of Digital Signatures – How to Sign with RSA and Rabin",
+      "authors": [
+        "Mihir Bellare",
+        "Phillip Rogaway"
+      ],
+      "year": 1996,
+      "venue": "Advances in Cryptology – EUROCRYPT ’96",
+      "publisher": "Springer",
+      "pages": "399-416",
+      "catalogId": "CL15219",
+      "citation": "M. Bellare and P. Rogaway. The Exact Security of Digital Signatures – How to Sign with RSA and Rabin. Advances in Cryptology – EUROCRYPT ’96, Springer, 1996, pp. 399–416.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-68339-9_34",
+      "catalogIdentityStatus": "DOI and title match catalog row CL15219 (the catalog title carries a trailing file name). The catalog row gives no authors or year; OpenAlex gives Mihir Bellare and Phillip Rogaway, 1996.",
+      "abstractSource": "OpenAlex holds no abstract for this DOI, and a title search found no other OpenAlex record of the paper with one. The note states only the paper's well-known subject, which its title names, and how it connects to this lab's own text."
+    },
+    {
+      "doi": "10.1145/501983.502013",
+      "title": "Securely combining public-key cryptosystems",
+      "authors": [
+        "Stuart Haber",
+        "Benny Pinkas"
+      ],
+      "year": 2001,
+      "venue": "Proceedings of the 8th ACM Conference on Computer and Communications Security (CCS ’01)",
+      "publisher": "ACM",
+      "pages": "215-224",
+      "catalogId": "CL11201",
+      "citation": "S. Haber and B. Pinkas. Securely Combining Public-Key Cryptosystems. Proceedings of the 8th ACM Conference on Computer and Communications Security (CCS ’01), ACM, 2001, pp. 215–224.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1145/501983.502013",
+      "catalogIdentityStatus": "DOI, title, year and first author match catalog row CL11201.",
+      "abstractSource": "The note follows the OpenAlex abstract."
     }
   ],
   "enrichmentScope": "Minimum-four relevant catalog DOI readings for RSA-OAEP encryption, RSA-PSS signing, their digest and key-purpose guidance. Existing template citations retained; no change to cryptographic operations or scientific acceptance.",
@@ -143,5 +232,6 @@
         "selectionReason": "Key-management guidance for assigning keys to purposes and managing their lifetimes. The classroom reuse of one RSA pair for two demonstrations does not establish a production key-management profile."
       }
     ]
-  }
+  },
+  "researchPassScope": "Research and attack papers added to Further reading on 2026-12-23, each checked against its OpenAlex record (title, year, first author) and the Master Catalog row; notes limited to the OpenAlex abstract, or to the title and the lab's own text where OpenAlex has no abstract. Earlier records and their scope are unchanged."
 }

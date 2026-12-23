@@ -1,0 +1,7 @@
+[
+  { "id": "rsa-educational", "title": "Educational RSA" },
+  { "id": "iron-letter", "title": "Iron Letter" },
+  { "id": "hpke-envelope", "title": "HPKE Envelope" },
+  { "id": "ed25519-forge", "title": "Ed25519 Forge" },
+  { "id": "hash-zoo", "title": "Hash Zoo" }
+]
